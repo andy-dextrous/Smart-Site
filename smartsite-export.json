@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "identity": {
-    "contentSha256": "d27128844fe8a6105d7e4d9d0aef56cc84f24186f6a34ab34a34752f50447b61",
-    "version": "4.0.2",
-    "sourceRevision": "6489a018bff0049a383a3c6abb3b8ae416ff37aa",
+    "contentSha256": "4b55502c29df0700a4086dfd8bf903eeaf87e6ea8064119dc1d61f0af0878f21",
+    "version": "4.0.3",
+    "sourceRevision": "fdd6f7582b91a5b93db3a254b8d7cb74a7a6de09",
     "sourceModified": false
   },
   "files": [
@@ -73,11 +73,11 @@
     },
     {
       "path": ".agents/skills/smartsite-data/SKILL.md",
-      "sha256": "638cee8b8a4d2d380d8679fce0b557b36442ab4fd52f9ba567b20deee6fded34"
+      "sha256": "5cf3f9e0e1a592f8416206999fc405dacfe4a9224739b462931abb75f8da0de6"
     },
     {
       "path": ".agents/skills/smartsite-launch/SKILL.md",
-      "sha256": "a1180b3a181ffe9b40afcd0f677f4829e5fdab2e5df005e38fc1c62de3337807"
+      "sha256": "e0d00da37333b08c0eb8f0e34b311b6c8fae6f2b30d70011bc59335e3199c0cb"
     },
     {
       "path": ".agents/skills/smartsite-repair/SKILL.md",
@@ -157,11 +157,11 @@
     },
     {
       "path": ".claude/skills/smartsite-data/SKILL.md",
-      "sha256": "638cee8b8a4d2d380d8679fce0b557b36442ab4fd52f9ba567b20deee6fded34"
+      "sha256": "5cf3f9e0e1a592f8416206999fc405dacfe4a9224739b462931abb75f8da0de6"
     },
     {
       "path": ".claude/skills/smartsite-launch/SKILL.md",
-      "sha256": "a1180b3a181ffe9b40afcd0f677f4829e5fdab2e5df005e38fc1c62de3337807"
+      "sha256": "e0d00da37333b08c0eb8f0e34b311b6c8fae6f2b30d70011bc59335e3199c0cb"
     },
     {
       "path": ".claude/skills/smartsite-repair/SKILL.md",
@@ -221,11 +221,11 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "7be88b7c74fe89456793bf2f11ba18970021ab93aa70a24a4523f015877abb12"
+      "sha256": "4e30579f50becb4b16ad309bb4e2033af3f5cbb63c675ffe21d00ad407186aea"
     },
     {
       "path": "CLAUDE.md",
-      "sha256": "7be88b7c74fe89456793bf2f11ba18970021ab93aa70a24a4523f015877abb12"
+      "sha256": "4e30579f50becb4b16ad309bb4e2033af3f5cbb63c675ffe21d00ad407186aea"
     },
     {
       "path": "components.json",
@@ -273,7 +273,7 @@
     },
     {
       "path": "config/smartsite-release.json",
-      "sha256": "8f5d83c13aaa66c3d6d8f5f88dcf0128645804407c6658f786fbf2b89b30ee60"
+      "sha256": "a7c9e4672c3d4da0cdd83a1a62270e46f1f0e5fc20fbd847a81d3a43e0c7535f"
     },
     {
       "path": "docker/backup-self-hosted.sh",
@@ -441,7 +441,7 @@
     },
     {
       "path": "docs/index.md",
-      "sha256": "1fa374b2e5fad5d6b942d8f70073514684ec978051af76a0c7b7dae89c65b7ea"
+      "sha256": "3b481e847ecd998cc036de2d6b51daf54e26be13402d57b6524c9dac81fec59a"
     },
     {
       "path": "docs/PLANS.md",
@@ -521,7 +521,7 @@
     },
     {
       "path": "docs/upgrades/4.0.0/CHANGE-MAP.md",
-      "sha256": "3f56c0359a126834a464cd78e609a624c18fc416dbc7d8746e9575ae0e9f542a"
+      "sha256": "6a5ce2e17e86193f30c14a8304fd40e2b5797849d485e00434806c1239f6bdc9"
     },
     {
       "path": "docs/upgrades/4.0.0/file-map.json",
@@ -533,7 +533,7 @@
     },
     {
       "path": "docs/upgrades/4.0.0/README.md",
-      "sha256": "6e25525360c10e53befeb591267a6bdbaa68c9363fbb4eb3f8c61a311d239529"
+      "sha256": "6c51446d4fd64ddf36848a31ba5e5061c498fb0e3118767fc9abd6449259767c"
     },
     {
       "path": "docs/upgrades/4.0.0/settings-map.json",
@@ -541,11 +541,27 @@
     },
     {
       "path": "docs/upgrades/4.0.0/UPGRADE.md",
-      "sha256": "ea57ef5a588a5202aeefc4bc9b98a87464fe2ac76ee1b523ba5f5c57a3b7c4ab"
+      "sha256": "a0963e981bba2db4aaf169dd739a012b70ca08ba49fcfb250e1c72768a3285ac"
     },
     {
       "path": "docs/upgrades/4.0.2/file-map.json",
       "sha256": "578470408d7d3ce56a6f1f766081f938a076fe732815df9a0ab4b5f5ddd7bd1b"
+    },
+    {
+      "path": "docs/upgrades/custom-sites.md",
+      "sha256": "c8390d54f2fefa7f347d88aeeddee707094f43ab95963c32615d3f643c717257"
+    },
+    {
+      "path": "docs/upgrades/evidence.md",
+      "sha256": "29483bc5cbeddd80c4a95916c4bf9caee752006766d36dcd96556e2f3470b67a"
+    },
+    {
+      "path": "docs/upgrades/example.md",
+      "sha256": "65bfd052cd743baf3029582a7ac58437ee5061ea37259b81100e459f2afc765a"
+    },
+    {
+      "path": "docs/upgrades/plan-template.md",
+      "sha256": "867424f1fa4e441b5bfac365d2dbdbab665efb1da3115f2edbd6a60012ac20e7"
     },
     {
       "path": "docs/workflows/cli.md",
@@ -569,7 +585,7 @@
     },
     {
       "path": "docs/workflows/docker-media.md",
-      "sha256": "1040fc5ed5cea5f5d4110271a6b8adfb10b84872e8ebfc39496d27d5bc462e80"
+      "sha256": "3eb1ec4137109e72883c4d481eeba4410bfc92bf57de59f5a2545c82cfcf6b5d"
     },
     {
       "path": "docs/workflows/feature-toggles.md",
@@ -597,7 +613,7 @@
     },
     {
       "path": "docs/workflows/upgrading.md",
-      "sha256": "6ca99263b7fe9bead0e0e101e8f5f39b73c23c0429ad57ab13b8d132e3950a57"
+      "sha256": "ed14ac1f06acfa02761e08d6a0590c2e44a02ce605b37f35a6e86c9a7a230a4b"
     },
     {
       "path": "eslint.config.mjs",
@@ -617,7 +633,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "a52afa2303f1bdc2e170d7d654619b3df0e8224fc96529c334c75b01f079a2b7"
+      "sha256": "43d71cd51fe9faac1e087b8556be656c7d92ef5fc1711ad83b1d075f05ffe83a"
     },
     {
       "path": "patches/undici@6.20.0.patch",
@@ -701,7 +717,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "5818bc90eb591bc5d3cb0ffd93355836ccdf118c400acca02705957aa59453d0"
+      "sha256": "86f9488c9b26943bbc2b23ef48b70f94a938d4721254f2302ae35e311eb50c48"
     },
     {
       "path": "redirects.js",
@@ -817,7 +833,7 @@
     },
     {
       "path": "scripts/upgrades/4.0.0/common.mjs",
-      "sha256": "10eb1223a935c03df6dfbe2aecb8bc72e4e1658b3ef57d154ed90d010dab96b7"
+      "sha256": "0188accfd8469e7fee01dc537c05671b9292b5967d8e332ac18755f2a422184e"
     },
     {
       "path": "scripts/upgrades/4.0.0/data-worker.mjs",
@@ -833,7 +849,7 @@
     },
     {
       "path": "scripts/upgrades/4.0.0/migrate.mjs",
-      "sha256": "c3b49cbe7ff9f413be3d9a56ed152fef598d1dda3233a3fe082dff31042c0f06"
+      "sha256": "dd85d39b9c80b89d08d9f4f156d73d274393e90c5c5cffd8d1c40b3dfc3e11fe"
     },
     {
       "path": "scripts/upgrades/4.0.0/mongo.mjs",
@@ -854,6 +870,10 @@
     {
       "path": "scripts/upgrades/4.0.0/verify.mjs",
       "sha256": "9e1ef7c4f2e3e23d32aa62a632d91a93c7ebad8b31bc01f8f7cbd6827f30da07"
+    },
+    {
+      "path": "scripts/upgrades/evidence.mjs",
+      "sha256": "db520d8b3912790903f67361a7ecde247219c70d6ec547e813d48eb37c16d907"
     },
     {
       "path": "scripts/upgrades/preview-provision.ts",
@@ -2397,7 +2417,7 @@
     },
     {
       "path": "tests/fixtures/docker-app-upgrade.mjs",
-      "sha256": "48cf6358febdb5c204d3154fb9022778738b22898656419bc89793244ecf348f"
+      "sha256": "c725650221cff6d332fc41aefb4622323fbfe2890dfdf533600e0834ee484829"
     },
     {
       "path": "tests/fixtures/docker-upgrade.mjs",
@@ -2584,6 +2604,10 @@
       "sha256": "0aed94316e97806bde93f0bff3f17becda84ab7039a951dc904dc6d4ef8eec02"
     },
     {
+      "path": "tests/unit/upgrade-evidence.test.ts",
+      "sha256": "756a2a753f6dbb4192eb4dc20723ff41c226dfad2ec1483f008aa678f29118ce"
+    },
+    {
       "path": "tests/unit/website-composition.test.ts",
       "sha256": "460c959121a719fa502b04bf52b3dbd06b7fe103c04e7e89e0524a05954c8c1d"
     },
@@ -2601,7 +2625,7 @@
     },
     {
       "path": "tests/upgrades/prepare.mjs",
-      "sha256": "d3e556c3ead2b68c02f412b9d00b47682836a7f27965560c37969876573ffd9a"
+      "sha256": "c3067a975878724c1e02a9bb727fec39676b113a413a93743fd6b474bca579a4"
     },
     {
       "path": "tests/upgrades/README.md",
@@ -2609,11 +2633,11 @@
     },
     {
       "path": "tests/upgrades/request-contract.mjs",
-      "sha256": "3fe124f8a757eda0c326ae23505238766c64ac239b01b68b4cd5661117f518bd"
+      "sha256": "f82176b5612dc93d403b145431a317a942eab98251bd5d508bed333088f7af7f"
     },
     {
       "path": "tests/upgrades/run.mjs",
-      "sha256": "36307de17640ffba2d12cd3efc778dc9132201b094cf259288d4f8228bac08ba"
+      "sha256": "56999a8dff4a8d76ad6cc450e1a908d5f316b0f0c03f479cdc66af0a9aeb19b6"
     },
     {
       "path": "tsconfig.json",

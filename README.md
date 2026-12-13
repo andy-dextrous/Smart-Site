@@ -249,7 +249,7 @@ Codex skills live in `.agents/skills/` and Claude skills in `.claude/skills/`. E
 - **Styling:** edit frontend components/design tokens or CMS presentation in `src/components/cms`.
 - **Storage, email or localization:** configure the corresponding native Payload adapter or plugin.
 
-See [native configuration](docs/engineering/configuration-system.md) for a complete collection example and storage recipes. Existing sites follow the [upgrade guide](docs/workflows/upgrading.md): a reviewed source-only merge for the 4.0.2 layout update, or the versioned 3.x upgrade kit with backup/restore and content-preservation checks.
+See [native configuration](docs/engineering/configuration-system.md) for a complete collection example and storage recipes. For an existing site, [choose the upgrade path](docs/workflows/upgrading.md) before changing files. The [custom site guide](docs/upgrades/custom-sites.md) covers older releases and workspaces with a [plan template](docs/upgrades/plan-template.md), [example](docs/upgrades/example.md) and [database and screenshot checks](docs/upgrades/evidence.md).
 
 ## Project structure
 

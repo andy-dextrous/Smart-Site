@@ -1,4 +1,4 @@
-# SmartSite 3.x → 4.0.2 change map
+# SmartSite 3.x → 4.0.3 change map
 
 The top-level `package.json` owns the product version. `config/smartsite-release.json` records supported upgrades; `smartsite-export.json` records artifact hashes. See [file-map.json](file-map.json) for exact moves. A null destination means the framework module was removed and any customization requires reconciliation.
 

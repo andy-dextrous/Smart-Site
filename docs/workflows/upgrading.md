@@ -1,16 +1,30 @@
-# Upgrade and recovery
+# Upgrade an existing SmartSite
 
-An existing site owns all its source and data. Upgrade with a reviewed three-way comparison of the original release, the customized site and the new release. Preserve custom code, dependencies, scripts, workflows, environment identity and content.
+Start in the **target release**. Use the existing site as the reference for behavior. A new starter can have different defaults. Do not run first launch, bootstrap, seed, content transfer or identity adoption on a populated site.
 
-For **3.0.0 or 3.0.1 → 4.0.2**, follow the [versioned upgrade kit](../upgrades/4.0.0/README.md). It includes inspection, source reconciliation, backup/restore verification, idempotent legacy-job conversion and preservation checks. Run it in a restored rehearsal first, then in the original site directory during the authorized cutover. Do not bootstrap, seed, adopt a new identity or move local runtime state to another folder as an upgrade shortcut.
+## Choose the path to 4.0.3
 
-Older sites first need a separately verified 3.x transition. Unknown baselines and unresolved customizations stop with a report. PostgreSQL needs its own reviewed migration; automatic 4.0 data migration supports Mongo replica sets.
+Verify the original export against Git history and release artifacts. A site's current package version alone cannot prove its origin. First identify the site root, workspace owner, package manager, hosting and data adapter. Read down the table and use the first matching row.
 
-Source rollback restores the prior code/lockfile against compatible data. Whole-database restoration is different: freeze writes, preserve edits made after cutover, and restore coordinated source/database/media snapshots only within the owner's authorized recovery scope. Never silently discard post-cutover edits.
+| Evidence | Next step |
+| --- | --- |
+| Unknown origin or conflicting evidence | [Recover the baseline](../upgrades/custom-sites.md#1-identify-three-sources). Report what is missing. Stop before applying changes. |
+| Older than 3.x, embedded in a workspace, mixed releases or different identity/storage assumptions | [Custom site procedure](../upgrades/custom-sites.md). Older sites need a verified 3.x transition. No automated 2.x upgrade. |
+| Verified 3.0.0 or 3.0.1 standalone, including local edits | [Versioned upgrade kit](../upgrades/4.0.0/README.md). Rehearse from restore. Automatic data migration requires MongoDB replica sets and the kit's exact prerequisites. PostgreSQL needs a separately reviewed migration. |
+| 4.0.1 or verified private 4.0.0 source | [Apply the 4.0.2 layout](#apply-the-402-layout), then include the patch below. No database conversion. |
+| 4.0.2 | [Apply the patch](#apply-the-403-patch). No file moves or data migration. |
+| 4.0.3 | Confirm local changes and evidence. No version upgrade required. |
+| Other or newer version | Stop. Obtain the matching release procedure. Avoid downgrades. |
 
-The earlier [native MCP transition notes](../releases/native-mcp-transition.md) remain relevant to sites that still contain the retired chat/AI runtime. They are not the 4.0 procedure.
+For substantial changes, copy the [plan template](../upgrades/plan-template.md) into the site's own plan area. Use the [worked example](../upgrades/example.md) and [evidence tools](../upgrades/evidence.md) alongside the applicable procedure. Read the [native MCP transition notes](../releases/native-mcp-transition.md) if the retired chat runtime remains.
 
-## 4.0.1 → 4.0.2: source organization only
+## Apply the 4.0.3 patch
+
+Compare the verified 4.0.2 and 4.0.3 exports with the local site. Merge the agent routers, docs, skills, evidence helper and tests, package version, release metadata and version-bound upgrade scripts and fixtures together. Keep the existing 4.0.0 migration marker and 4.0.2 move map. Preserve local scripts, instructions, private state and dependencies. No app source, schema, lockfile, data or hosting changes are required. A site can also just consult the published guide.
+
+In a clean standalone copy with dependencies installed, run `pnpm test:unit` and `node tests/upgrades/request-contract.mjs`. Review the resulting diff. Revert only the patch if needed. Never run the 3.x migration kit on 4.x or resume an in-flight upgrade with a different kit.
+
+## Apply the 4.0.2 layout
 
 This release moves source files without changing the content schema, collection slugs, fields, URLs, settings, credentials or dependencies. Use the exact [source move map](../upgrades/4.0.2/file-map.json). The same layout mapping applies to a privately retained 4.0.0 source tree; 4.0.0 was not published as a public starter release.
 

@@ -7,6 +7,8 @@ description: Prepare or perform an authorized SmartSite launch, first content tr
 
 Paths below are relative to this project root (the folder containing package.json).
 
+For an existing site upgrade, start with `docs/workflows/upgrading.md` before any setup. Use its route table, plan template and evidence tools. For older forks or sites inside a workspace, read `docs/upgrades/custom-sites.md`. Never infer migration eligibility from a version edit.
+
 Read `docs/workflows/first-launch.md`, then the relevant hosted/self-hosted sections of `docs/workflows/deployment.md`. For existing sites also read `docs/workflows/upgrading.md`. Local startup does not require choosing a hosting provider. Prepare a reviewable preview and concrete deployment/content report before requesting a genuinely missing domain, account, cost or publication decision.
 
 The exported repository owns all source, dependencies, workflows and skills. Use the site owner’s accounts. Code builds are not content backups. Initial launch must deliberately transfer approved content and reachable media, remap relationships and preserve publication intent. Excluded accounts need explicit mappings or an approved optional omission; never guess by name/email or copy source account IDs. Resolve required references before effects.
@@ -21,6 +23,6 @@ Finish with destination checks, actual browser inspection, durable asset verific
 
 The 4.0 upgrade guide is `docs/upgrades/4.0.0/README.md`. Upgrade a populated site in place; do not bootstrap, seed, transfer its database or regenerate its identity. Test the new source against a restored copy before cutover. Source conflicts must remain preserved and actionable. Confirm durable publication work exists for converted legacy jobs and completes in the actual serving runtime before declaring cutover finished.
 
-For a 4.0.1 → 4.0.2 folder-layout update, follow the source-only procedure in `docs/workflows/upgrading.md` and `docs/upgrades/4.0.2/file-map.json`. Preserve customized files and component references; do not run the 3.x data migration or recreate local identity.
+For a 4.0.1 → 4.0.2 or 4.0.3 folder-layout update, follow the source-only procedure in `docs/workflows/upgrading.md` and `docs/upgrades/4.0.2/file-map.json`. Preserve customized files and component references; do not run the 3.x data migration or recreate local identity.
 
 Self-hosting is opt-in. A fresh starter and normal local/hosted setup must have no `.smartsite-self-hosted/` directory or generated `smartsite-deployment.json`. Only after the owner chooses self-hosting, follow the deployment guide: initialize the manifest, configure the destination, then prepare its private environment. The helpers create the directory when needed. Preserve existing self-hosted state when upgrading; never delete it as cleanup.
